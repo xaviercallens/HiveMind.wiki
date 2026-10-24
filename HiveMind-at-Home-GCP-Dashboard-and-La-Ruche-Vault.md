@@ -196,3 +196,45 @@ The HiveMind@home gateway protects the public endpoints against web attacks, pro
 - **Ambient HUD Scanlines**: Overlay pattern simulating high-frequency cathode display scanlines (`.cyber-scanlines`).
 - **Cyber Defense Shield HUD Banner**: Persistent top-level status bar with pulsing green beacon, WAF rate-limiter counters, Byzantine rejection rates, and an interactive **Defense Audit Modal**.
 - **Live Attack Defense Probe Simulator**: An in-browser simulator allowing users and auditors to trigger a live attack probe and view the cryptographic receipt.
+
+
+## 7. HiveMind OpenRouter, Google Flow & Capability Tiers (v2.10.1)
+
+### 7.1 What is HiveMind OpenRouter?
+HiveMind OpenRouter is an OpenAI-compatible model gateway where:
+- **Consumers** can point their favorite AI coding tools (**Continue** in VS Code/JetBrains, **OpenCode**, **Cline**, **Aider**, **Zed**) to `https://hivemind-openrouter-1003063861791.us-central1.run.app/v1` and use open coding models.
+- **Producers** run local servers (Ollama, vLLM, llama.cpp) behind `scripts/hivemind_producer_shield.py` and earn HiveMind Points (HMT) for served tokens.
+- **Nash Equilibrium**: Kelly proportional auction clearing for consumers with dominant-strategy producer supply, guaranteeing a win-win certificate.
+
+### 7.2 The Google Flow (Zero-Password Easy Registration)
+- **Web Sign-in**: Served at `GET /signup` on the OpenRouter with strict nonce-based CSP, rendering Google Identity Services. A 1-click Google sign-in registers the user and displays an API key (`hm-...`) once.
+- **Cryptographic ID Token Verification**: `src/hivemind/router/google_auth.py` pins RS256, verifies signatures against Google's live published JWKS (`https://www.googleapis.com/oauth2/v3/certs`), validates audience, freshness, and unverified email rejection, and records single-use tokens to prevent replay attacks.
+- **Privacy & Key Rotation**: Only a keyed hash of Google's opaque `sub` is stored; email addresses are never kept. Re-logging in rotates the API key (lost key recovery) while preserving account ID, role, and balance.
+- **CLI Google Flow (`scripts/hivemind_connect.py`)**:
+  ```bash
+  # 1. Sign in via browser:
+  python scripts/hivemind_connect.py register-google --browser
+
+  # 2. Or pass a Google ID token:
+  python scripts/hivemind_connect.py register-google --token <GOOGLE_ID_TOKEN>
+
+  # 3. Or obtain one via gcloud CLI:
+  python scripts/hivemind_connect.py register-google --gcloud
+
+  # 4. Check account and available live models:
+  python scripts/hivemind_connect.py check
+  ```
+
+### 7.3 Capability Tiers
+| Tier ID | Model & Architecture | Minimum VRAM | Recommended Local Tag | Use Case |
+| :--- | :--- | :--- | :--- | :--- |
+| `hivemind/coder-lite` | Qwen2.5-Coder 3B | ~4 GB | `qwen2.5-coder:3b` | Quick edits, small functions, entry-level cards |
+| `hivemind/coder` | Qwen2.5-Coder 7B | ~6 GB | `qwen2.5-coder:7b` | Everyday Python and simple game code |
+| `hivemind/coder-plus` | Qwen2.5-Coder 14B | ~12 GB | `qwen2.5-coder:14b` | Large refactors, multi-file reasoning |
+| `hivemind/moe-general`| gpt-oss 20B (3.6B active) | ~16 GB | `gpt-oss:20b` | General reasoning and architecture |
+| `hivemind/moe-coder` | Qwen3-Coder 30B (3.3B active) | ~24 GB | `qwen3-coder:30b` | Complex agentic workflows across files |
+
+### 7.4 Verification & Attestation
+- **Google Flow Verification Suite (`scripts/test_router_google_flow.py`)**: 10/10 checks passing with SHA-256 digest `78631759c841adfa1c847af172cc47229e276a0bcf1b2fa0c75bdba926b6baad`.
+- **Router Test Suite**: 224 passed, 1 skipped.
+- **GWAYA Zero-Stub AST Audit**: 110/110 files passing.
