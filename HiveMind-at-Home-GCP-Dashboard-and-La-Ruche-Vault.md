@@ -138,9 +138,24 @@ uv run python scripts/run_hivemind_at_home_and_ruche_campaign.py
 
 - **Community Website (GitHub Pages)**: [https://xaviercallens.github.io/HiveMindatHome.github.io/](https://xaviercallens.github.io/HiveMindatHome.github.io/) ([`xaviercallens/HiveMindatHome.github.io`](https://github.com/xaviercallens/HiveMindatHome.github.io))
 - **Live GCP Cloud Run Gateway**: [https://hivemind-at-home-ruche-cfhmhmvv5a-uc.a.run.app](https://hivemind-at-home-ruche-cfhmhmvv5a-uc.a.run.app)
+- **Google Stitch MCP Design System**: Upgraded with the `Cyber-Honeycomb Supercluster` theme (Space Grotesk typography, JetBrains Mono telemetry, deep obsidian `#080d1e`/`#0e1324` surfaces, and neon amber `#fbbf24` / plasma cyan `#00eefc` glow).
+- **5 Core Languages**: Full real-time i18n support across English (`EN`), French (`FR`), Chinese (`中文`), Spanish (`ES`), and German (`DE`).
+- **Resilient Multi-Layer Visual Rendering**:
+  - **SVG-First Base Layer (`#cyber-bee-svg-layer`)**: Embedded vector honeycomb simulation ensures zero black frames even before client-side JavaScript initialization.
+  - **Dynamic 60 FPS HTML5 Canvas Overlay (`#cyber-bee-overview-canvas`)**: Smooth particle swarm dynamics illustrating idle consumer GPUs feeding 2-bit $E_8$ Gosset lattice gradients into La Ruche.
+  - **Standalone Vector Visuals**: Pre-rendered `cyber-bee-poster.svg` and `exoplanet-seti-visual.svg` available for static hosting and offline inspection.
 - **5 Interactive Cyber-Bee Screens**:
   1. **`01 // BEE & HIVE CONCEPT`**: Explains the Worker Bee + `La Ruche` Honeycomb Sparse MoE metaphor in simple terms with a live animated E8 Nectar flow canvas.
   2. **`02 // JOIN & COMPUTE POINTS`**: `< 1.5s` Gaming vs. Idle GPU Preemption Simulator + **Earn & Spend HiveMind Compute Points Studio** (`POST /api/v1/compute-points/redeem` for GWAYA Python coding, Astrophysics Exoplanet transit detection, Cosmic/Bee visual generation, and Lean 4 proofs).
   3. **`03 // MOE BEES (LA RUCHE)`**: Pretrained Specialist MoE Bees Catalog (`GWAYA-Code-Bee-v2.6`, `Gwen-Qwen2.5-MoE-Bee-v2.6`, `Astro-Exoplanet-SETI-Bee-v2.6`, `Lean4-Formal-Prover-Bee-v2.6`, `Gosset-E8-Math-Bee-v2.6`, `AlphaBio-Protein-Bee-v2.6`, `Rust-QUIC-Swarm-Bee-v2.6`, `Hardened-Hive-Firewall-Bee-v2.6`) hosted on **SocrateAI GCP Low-Cost Cloud Storage** (`gs://socrateai-hivemind-la-ruche-vault`).
   4. **`04 // COMMUNITY RESULTS CAROUSEL`**: 6-slide interactive milestone carousel covering Seasons 1–11.
   5. **`05 // TECH & LEADERBOARD`**: Live 60 FPS SETI Spectrum & Lattice Waterfall Analyzer, 4 Golden Engineering Invariants, and the Cyber-Bee GPU Contributor Leaderboard.
+
+---
+
+## 5. Verification Suite & Checksum Attestation
+
+The automated end-to-end verification suite (`scripts/test_public_gcp_hivemind_client.py`) verifies all 12 operational subsystems over public DNS and Cloud Storage:
+- **Cloud Run Deployment Revision:** `hivemind-at-home-ruche-00005-m7p` (`100%` traffic)
+- **Suite SHA-256 Digest:** `723dd9a1becc13b36559d3609b62c2d8fdd072e6a36bdabefc7c3aafe1a0d797`
+- **All Checks Passed:** `true` (Model download, PyTorch MoE forward pass, OpenAI completions, federated lease/submission quorum, compute points redemption, 5-language i18n dictionary, and vector media assets).
