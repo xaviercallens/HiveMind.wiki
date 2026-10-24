@@ -131,3 +131,16 @@ uv run python scripts/test_public_gcp_hivemind_client.py --url https://hivemind-
 ```bash
 uv run python scripts/run_hivemind_at_home_and_ruche_campaign.py
 ```
+
+---
+
+## 🐝 Cyber-Bee 5-Screen Community Portal & Open-Source Website (`v2.6.0`)
+
+- **Community Website (GitHub Pages)**: [https://xaviercallens.github.io/HiveMindatHome.github.io/](https://xaviercallens.github.io/HiveMindatHome.github.io/) ([`xaviercallens/HiveMindatHome.github.io`](https://github.com/xaviercallens/HiveMindatHome.github.io))
+- **Live GCP Cloud Run Gateway**: [https://hivemind-at-home-ruche-cfhmhmvv5a-uc.a.run.app](https://hivemind-at-home-ruche-cfhmhmvv5a-uc.a.run.app)
+- **5 Interactive Cyber-Bee Screens**:
+  1. **`01 // BEE & HIVE CONCEPT`**: Explains the Worker Bee + `La Ruche` Honeycomb Sparse MoE metaphor in simple terms with a live animated E8 Nectar flow canvas.
+  2. **`02 // JOIN & COMPUTE POINTS`**: `< 1.5s` Gaming vs. Idle GPU Preemption Simulator + **Earn & Spend HiveMind Compute Points Studio** (`POST /api/v1/compute-points/redeem` for GWAYA Python coding, Astrophysics Exoplanet transit detection, Cosmic/Bee visual generation, and Lean 4 proofs).
+  3. **`03 // MOE BEES (LA RUCHE)`**: Pretrained Specialist MoE Bees Catalog (`GWAYA-Code-Bee-v2.6`, `Gwen-Qwen2.5-MoE-Bee-v2.6`, `Astro-Exoplanet-SETI-Bee-v2.6`, `Lean4-Formal-Prover-Bee-v2.6`, `Gosset-E8-Math-Bee-v2.6`, `AlphaBio-Protein-Bee-v2.6`, `Rust-QUIC-Swarm-Bee-v2.6`, `Hardened-Hive-Firewall-Bee-v2.6`) hosted on **SocrateAI GCP Low-Cost Cloud Storage** (`gs://socrateai-hivemind-la-ruche-vault`).
+  4. **`04 // COMMUNITY RESULTS CAROUSEL`**: 6-slide interactive milestone carousel covering Seasons 1–11.
+  5. **`05 // TECH & LEADERBOARD`**: Live 60 FPS SETI Spectrum & Lattice Waterfall Analyzer, 4 Golden Engineering Invariants, and the Cyber-Bee GPU Contributor Leaderboard.
