@@ -236,5 +236,17 @@ HiveMind OpenRouter is an OpenAI-compatible model gateway where:
 
 ### 7.4 Verification & Attestation
 - **Google Flow Verification Suite (`scripts/test_router_google_flow.py`)**: 10/10 checks passing with SHA-256 digest `78631759c841adfa1c847af172cc47229e276a0bcf1b2fa0c75bdba926b6baad`.
-- **Router Test Suite**: 224 passed, 1 skipped.
-- **GWAYA Zero-Stub AST Audit**: 110/110 files passing.
+- **Router Test Suite**: 227 passed, 1 skipped.
+- **GWAYA Zero-Stub AST Audit**: 111/111 files passing.
+
+### 7.5 Interactive Web Portal & GPU Compute Point Calculator (v2.10.2)
+- **Root Portal & AI Playground (`GET /` and `/playground`)**:
+  - In-browser chat completion console with streaming token speed (tok/s), latency (ms), and cost telemetry.
+  - 1-click editor integration snippets (Python OpenAI SDK, Continue, Cline, Aider, OpenCode, cURL).
+  - Live account inspector (`/v1/hivemind/me`) displaying active reservations, role, and balance.
+  - Strict nonce-based CSP with `textContent`-only DOM manipulation.
+- **HiveMind@home Screen 02C Calculator & Live Console**:
+  - Interactive GPU selector (8 presets: RTX 3060 through RTX 4090, RX 7800 XT, Apple Silicon).
+  - Idle hours slider dynamically computing monthly HMT points and unlocked free coding tokens.
+  - Live OpenRouter gateway ping badge (measuring real-time latency in ms).
+  - Full multi-language localization across 5 languages (`en`, `fr`, `zh`, `es`, `de`).
