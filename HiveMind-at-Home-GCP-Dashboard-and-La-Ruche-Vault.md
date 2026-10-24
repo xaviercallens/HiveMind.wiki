@@ -159,3 +159,40 @@ The automated end-to-end verification suite (`scripts/test_public_gcp_hivemind_c
 - **Cloud Run Deployment Revision:** `hivemind-at-home-ruche-00005-m7p` (`100%` traffic)
 - **Suite SHA-256 Digest:** `723dd9a1becc13b36559d3609b62c2d8fdd072e6a36bdabefc7c3aafe1a0d797`
 - **All Checks Passed:** `true` (Model download, PyTorch MoE forward pass, OpenAI completions, federated lease/submission quorum, compute points redemption, 5-language i18n dictionary, and vector media assets).
+
+
+## 6. Cognitive Shield WAF, Attack Defense & Cyberpunk UI (v2.7.0)
+
+### 6.1 Attack Defense & Zero-Trust Security Suite
+The HiveMind@home gateway protects the public endpoints against web attacks, prompt injections, and Byzantine model poisoning:
+1. **HTTP Security Headers Enforcement**:
+   - `Content-Security-Policy`: Restricts scripts, styles, connects, media to `'self'`, `blob:`, and authorized GCP storage (`https://storage.googleapis.com`).
+   - `X-Frame-Options: DENY`: Prevents clickjacking and unauthorized iframe embeddings.
+   - `X-Content-Type-Options: nosniff`: Prevents MIME-confusion attacks.
+   - `X-XSS-Protection: 1; mode=block`: Legacy browser reflection defense.
+   - `Referrer-Policy: strict-origin-when-cross-origin`: Prevents referrer leakage.
+   - `Permissions-Policy`: Restricts sensitive hardware features (camera, microphone, payment, geolocation, usb).
+   - `Cross-Origin-Opener-Policy: same-origin-allow-popups`.
+2. **Sliding-Window Token Bucket Rate Limiter**:
+   - GET threshold: 180 requests/minute.
+   - POST threshold: 45 requests/minute.
+   - Returns HTTP 429 Too Many Requests with `Retry-After: 60` and `X-RateLimit-*` headers upon abuse.
+   - Exposes real-time WAF telemetry at `GET /api/v1/defense/status`.
+3. **Strict Input Sanitization & Payload Neutralization**:
+   - `sanitize_handle`: Restricts contributor handles to `^[a-zA-Z0-9_@.\-]{2,64}$`, blocking null bytes (`\x00`), path traversal (`..`), and tag injections.
+   - `sanitize_prompt_text`: Truncates inputs to 4,096 characters and neutralizes `<script>`, `javascript:`, `onerror=`, `<iframe>` into safe `[SANITIZED_INJECTION_PAYLOAD]` strings.
+   - Live probe testing endpoint: `POST /api/v1/defense/test`.
+4. **Byzantine Poisoning Rejection**:
+   - Canonical rank $r=4$ SVD spectral energy retention check.
+   - Two-statistic replay spot-check ($\text{cosine\_sim} \ge 0.95$, $\text{L2\_drift} \le 0.05$).
+   - Strict monotonic holdout NLL reduction ($\text{NLL}_{\text{after}} < \text{NLL}_{\text{before}}$).
+   - 100.0% poison rejection under 37.5% Byzantine adversaries.
+   - 128/128 formal Lean 4 theorems (0 sorry, 0 custom axioms).
+
+### 6.2 Cyberpunk UI & Antigravity Design Features
+- **Liquid Glass Refraction**: Semi-transparent dark cards (`backdrop-filter: blur(14px)`) with subtle inner borders and layered elevation shadows.
+- **Cyberpunk Chamfers**: Angled 45° chamfers on action buttons and status pills (`clip-path: polygon(...)`).
+- **Tactile Feedback**: Interactive press state depressions (`:active { transform: scale(0.97) translateY(1px); }`) and hover glows.
+- **Ambient HUD Scanlines**: Overlay pattern simulating high-frequency cathode display scanlines (`.cyber-scanlines`).
+- **Cyber Defense Shield HUD Banner**: Persistent top-level status bar with pulsing green beacon, WAF rate-limiter counters, Byzantine rejection rates, and an interactive **Defense Audit Modal**.
+- **Live Attack Defense Probe Simulator**: An in-browser simulator allowing users and auditors to trigger a live attack probe and view the cryptographic receipt.
