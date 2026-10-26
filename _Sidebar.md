@@ -1,6 +1,7 @@
 ### 🧠⚡ HiveMind Wiki
 
 - 🏠 **[Home](Home)**
+- 🏆 **[0. Live Results, Lessons Learned & Roadmap](Live-Results-Lessons-Learned-and-Roadmap)**
 - 🏛️ **[1. Architecture & 5-Layer Stack](Architecture-and-5-Layer-Stack)**
 - 🎮 **[2. Consumer GPU Setup & Steam Tool](Consumer-GPU-Node-Setup-and-Steam-Tool)**
 - 🧬 **[3. 128-MoE 3-Tier, Prefetch & SVD](Sparse-MoE-Upcycling-and-SVD-Rank-Projection)**

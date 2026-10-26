@@ -1,6 +1,6 @@
-# 📚 11. Acknowledgments, Leveraged Open-Source GitHub Repositories & Academic Citations (`v1.9.0`)
+# 📚 11. Acknowledgments, Leveraged Open-Source GitHub Repositories & Academic Citations (`v3.8.0`)
 
-**Project HiveMind** gratefully acknowledges the open-source distributed machine learning community, academic researchers across outer-loop `DiLoCo` and Mixture-of-Experts (`MoE`) architectures, and our human & AI contributor community (`52/52` merged Pull Requests across Waves 1–6).
+**Project HiveMind** gratefully acknowledges the open-source distributed machine learning community, academic researchers across outer-loop `DiLoCo` and Mixture-of-Experts (`MoE`) architectures, and our vibrant human & AI contributor community (`217` merged Pull Requests across Seasons 1–18).
 
 ---
 
@@ -52,8 +52,18 @@ All 8 upstream reference repositories are archived in `sub_projects/hivemind/ref
 
 ---
 
-## 3. Open-Source Contributor Acknowledgments (`52/52` Merged Pull Requests)
+## 3. Open-Source Contributor Acknowledgments & Hall of Honor (`217` Merged Pull Requests)
 
-- **`@clark719664`**: 44 merged Pull Requests across Waves 1–6 (`PRs #6`–`#10`, `#21`–`#25`, `#32`, `#34`–`#42`, `#63`–`#77`, `#79`–`#82`, `#88`–`#91`).
-- **`@pedromineo`**: 5 merged Pull Requests (`PR #33`, `#52`–`#55`).
-- **`@radialmonster`**: 2 merged Pull Requests (`PR #11`, `#78`).
+HiveMind is an open autopoietic collaboration between human engineers, volunteer citizen compute providers, and autonomous AI coding agents:
+
+- **[`@xaviercallens`](https://github.com/xaviercallens)**: Founding Protocol Architect & Principal Maintainer. Conception of HiveMind, 4 Core Pillars, ANSE autopoietic physics, RTX 2070 stress suites, strategy optimizer (`SI-01..05`), and project stewardship.
+- **Claude Code Agent**: Autonomous AI Co-Developer on over 100 Pull Requests (`PR #180`–`#217`), implementing router multi-endpoint dispatch, Litestream single-writer resilience, and Season 18 Energy-Bee specifications.
+- **Antigravity CLI Agent**: Autonomous Neuro-Symbolic Agent enforcing zero-trust execution attestation, 25-vector red-team gate enforcement, 128 Lean 4 proof validations, and autonomous 30m/2h live monitoring.
+- **`Pioneer #1` (`user.913f8b6732605708`)**: Pioneer Citizen Prosumer. First public prosumer node, serving **205 live completions** on dedicated hardware and earning 844+ HMT in compute reciprocity.
+- **[`@clark719664`](https://github.com/clark719664)**: Grandmaster Core, Networking & Formal Verification. 44 merged Pull Requests across Waves 1–6 (`PRs #6`–`#10`, `#21`–`#25`, `#32`, `#34`–`#42`, `#63`–`#77`, `#79`–`#82`, `#88`–`#91`), 47 Lean 4 theorems, EF21-DiLoCo, and TURN ChannelBind.
+- **[`@pedromineo`](https://github.com/pedromineo)**: Multi-Vendor GPU & Fault Resiliency. 5 merged Pull Requests (`PR #33`, `#52`–`#55`), WAN QUIC fault-injection, and 64KB CAS seeding.
+- **[`@radialmonster`](https://github.com/radialmonster)**: Agent Arena & Steam Store Tooling. 2 merged Pull Requests (`PR #11`, `#78`), Season 6 Agent Arena HUD, and Steam tooling audits.
+- **[`@lyrasol99-dev`](https://github.com/lyrasol99-dev)**: Infrastructure stability reviews and dashboard telemetry metrics.
+- **`cybervalkyrie-fr-5ecb`**: Community Prosumer. Rapid onboarding, producer node contribution, and validation of `hivemind/bee-stars`.
+- **`u/artsnumeriques`**: Community Champion (`r/artificielle`). Essential French community outreach guidance, ethical citizen AI advocacy, and forum moderation feedback.
+- **The 47 Registered Citizen Accounts & Prosumers**: Providing decentralized inference compute and testing real workloads across France, Europe, and globally.
