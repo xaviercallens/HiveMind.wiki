@@ -14,8 +14,9 @@
 - 📚 **[11. Acknowledgments & Academic Citations](Acknowledgments-and-Academic-Citations)**
 - 🧭 **[12. Developer Swarm Progression Guide](Developer-Swarm-Progression-Guide)**
 - 📡 **[13. HiveMind@home, GCP & La Ruche Vault](HiveMind-at-Home-GCP-Dashboard-and-La-Ruche-Vault)**
-- 🤝 **[14. Human and Agent Workflow (current rules)](Human-and-Agent-Workflow)**
-- 🧬 **[15. Season 18 — Energy-Bees](Season-18-Energy-Bees)**
+- 🔌 **[14. Connect your IDE to the OpenRouter](Connect-Your-IDE-to-the-HiveMind-OpenRouter)**
+- 🤝 **[15. Human and Agent Workflow (current rules)](Human-and-Agent-Workflow)**
+- 🧬 **[16. Season 18 — Energy-Bees](Season-18-Energy-Bees)**
 
 ---
 **Community Discussions & Links**
