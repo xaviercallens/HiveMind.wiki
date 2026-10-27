@@ -11,7 +11,7 @@ Welcome to the official **Project HiveMind** Wiki! This knowledgebase is synchro
 > - **Must Read:** **[🌟 Live Results, Engineering Lessons Learned & Community Gratitude](Live-Results-Lessons-Learned-and-Roadmap)** — Complete report on our 100 assimilated BOINC MoE workunits, Dual-GPU live serving (Tesla T4 + RTX 2070), real user telemetry (47 accounts, 1,427 completions), unvarnished lessons learned, and heartfelt thanks to all contributors!
 > - Current Rules for Humans and Agents: **[Human and Agent Workflow](Human-and-Agent-Workflow)**.
 > - Active Roadmap: **[Season 18 — Energy-Bees](Season-18-Energy-Bees)** (tasks #209–#213, epic #208) & **[Season 17 — CrowdSwarm Federation](https://github.com/xaviercallens/HiveMind/issues/204)**.
-> - Live Portals: **[Web Portal (GitHub Pages)](https://xaviercallens.github.io/HiveMindatHome.github.io/)** · **[La Ruche](https://hivemind-at-home-ruche-cfhmhmvv5a-uc.a.run.app/)** · **[OpenRouter API](https://hivemind-openrouter-cfhmhmvv5a-uc.a.run.app)** · **[Zenodo v3.8.0 DOI: 10.5281/zenodo.23649757](https://doi.org/10.5281/zenodo.23649757)**.
+> - Live Portals: **[Web Portal (GitHub Pages)](https://hivemindathome.github.io/)** · **[La Ruche](https://hivemind-at-home-ruche-cfhmhmvv5a-uc.a.run.app/)** · **[OpenRouter API](https://hivemind-openrouter-cfhmhmvv5a-uc.a.run.app)** · **[Zenodo v3.8.0 DOI: 10.5281/zenodo.23649757](https://doi.org/10.5281/zenodo.23649757)**.
 
 ---
 

@@ -124,7 +124,7 @@ Project HiveMind is a collective achievement. We express our deepest gratitude t
 
 1. **Test the Live Endpoints:**
    * OpenRouter API: `https://hivemind-openrouter-cfhmhmvv5a-uc.a.run.app`
-   * Web Portal: [`https://xaviercallens.github.io/HiveMindatHome.github.io/`](https://xaviercallens.github.io/HiveMindatHome.github.io/)
+   * Web Portal: [`https://hivemindathome.github.io/`](https://hivemindathome.github.io/)
    * La Ruche Console: `https://hivemind-at-home-ruche-cfhmhmvv5a-uc.a.run.app/`
 2. **Claim an Open Season 18 Task:**
    * Pick an issue from [#208 (Epic: Operation Energy-Bees)](https://github.com/xaviercallens/HiveMind/issues/208).

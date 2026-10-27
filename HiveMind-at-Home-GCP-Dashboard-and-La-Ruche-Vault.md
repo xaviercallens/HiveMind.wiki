@@ -136,7 +136,7 @@ uv run python scripts/run_hivemind_at_home_and_ruche_campaign.py
 
 ## 🐝 Cyber-Bee 5-Screen Community Portal & Open-Source Website (`v2.6.0`)
 
-- **Community Website (GitHub Pages)**: [https://xaviercallens.github.io/HiveMindatHome.github.io/](https://xaviercallens.github.io/HiveMindatHome.github.io/) ([`xaviercallens/HiveMindatHome.github.io`](https://github.com/xaviercallens/HiveMindatHome.github.io))
+- **Community Website (GitHub Pages)**: [https://hivemindathome.github.io/](https://hivemindathome.github.io/) ([`xaviercallens/HiveMindatHome.github.io`](https://github.com/xaviercallens/HiveMindatHome.github.io))
 - **Live GCP Cloud Run Gateway**: [https://hivemind-at-home-ruche-cfhmhmvv5a-uc.a.run.app](https://hivemind-at-home-ruche-cfhmhmvv5a-uc.a.run.app)
 - **Google Stitch MCP Design System**: Upgraded with the `Cyber-Honeycomb Supercluster` theme (Space Grotesk typography, JetBrains Mono telemetry, deep obsidian `#080d1e`/`#0e1324` surfaces, and neon amber `#fbbf24` / plasma cyan `#00eefc` glow).
 - **5 Core Languages**: Full real-time i18n support across English (`EN`), French (`FR`), Chinese (`中文`), Spanish (`ES`), and German (`DE`).
