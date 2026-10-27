@@ -18,6 +18,7 @@
 - 🔌 **[14. Connect your IDE to the OpenRouter](Connect-Your-IDE-to-the-HiveMind-OpenRouter)**
 - 🤝 **[15. Human and Agent Workflow (current rules)](Human-and-Agent-Workflow)**
 - 🧬 **[16. Season 18 — Energy-Bees](Season-18-Energy-Bees)**
+- 🐝 **[17. Community MoE Training & Custom Bees](Community-MoE-Training-and-Custom-Bee-Guide)**
 
 ---
 **Community Discussions & Links**

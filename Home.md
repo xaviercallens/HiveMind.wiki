@@ -50,6 +50,8 @@ Welcome to the official **Project HiveMind** Wiki! This knowledgebase is synchro
     - Live command deck, Kelly market clearing, Litestream SQLite ledger, and honeycomb cell vault.
 12. **[🧬 12. Season 18 — Operation Energy-Bees](Season-18-Energy-Bees)**
     - Physical energy function ($E$), execution sandbox, Banach fixed-point hot swapping, and warm verifiers.
+13. **[🐝 13. Community MoE Training, Custom Bees & Open-Source Datasets](Community-MoE-Training-and-Custom-Bee-Guide)**
+    - "Bring Your Own Bee & Dataset" decentralized training under 8 GB VRAM (NF4 Gemma & Qwen 3.5), prorated fair-share leaderboard, and public open-source charter.
 
 ---
 
